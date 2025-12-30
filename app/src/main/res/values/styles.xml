@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.LanguageRecognition" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#0084FF</item>
+        <item name="colorPrimaryDark">#0066CC</item>
+        <item name="colorAccent">#34C759</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
